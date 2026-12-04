@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | NIRANJAN V| **Reg. No.:** |26018155 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |12/10/2026 | **Batch / Section:** | |
 
 ---
 
